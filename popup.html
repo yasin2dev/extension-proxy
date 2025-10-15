@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Proxy Manager</title>
+    <style>
+      body {
+        font-family: sans-serif;
+        width: 250px;
+        padding: 10px;
+      }
+      .form-group {
+        margin-bottom: 10px;
+      }
+      label {
+        display: block;
+        margin-bottom: 5px;
+      }
+      input {
+        width: 95%;
+        padding: 5px;
+      }
+      .buttons {
+        display: flex;
+        justify-content: space-between;
+      }
+      button {
+        padding: 8px 12px;
+      }
+    </style>
+  </head>
+  <body>
+    <h3>PAC Script</h3>
+    <div class="form-group">
+      <label for="pac-url">PAC Script URL:</label>
+      <input type="url" id="pac-url" placeholder="https://..." />
+    </div>
+    <div class="buttons">
+      <button id="set-pac">Set PAC</button>
+    </div>
+
+    <hr style="margin: 15px 0" />
+
+    <div class="buttons" style="justify-content: center">
+      <button id="disable-proxy">Disable Proxy</button>
+    </div>
+    <script src="popup.js"></script>
+  </body>
+</html>

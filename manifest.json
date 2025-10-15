@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Proxy Manager",
+  "version": "1.0",
+  "description": "A simple extension to manage browser proxy settings.",
+  "permissions": ["proxy", "storage"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "omnibox": {
+    "keyword": "wproxy"
+  }
+}
